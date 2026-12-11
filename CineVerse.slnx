@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CineVerse.BussinessLayer/CineVerse.BussinessLayer.csproj" />
+  <Project Path="CineVerse.DataAccessLayer/CineVerse.DataAccessLayer.csproj" />
+  <Project Path="CineVerse.EntityLayer/CineVerse.EntityLayer.csproj" />
+</Solution>
