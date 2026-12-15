@@ -2,4 +2,5 @@
   <Project Path="CineVerse.BussinessLayer/CineVerse.BussinessLayer.csproj" />
   <Project Path="CineVerse.DataAccessLayer/CineVerse.DataAccessLayer.csproj" />
   <Project Path="CineVerse.EntityLayer/CineVerse.EntityLayer.csproj" />
+  <Project Path="CineVerse_PresentationLayer/CineVerse_PresentationLayer.csproj" Id="be431d90-e68a-4d54-bf5f-11c9240dbe51" />
 </Solution>

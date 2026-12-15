@@ -1,10 +1,14 @@
-﻿namespace CineVerse.DataAccessLayer.Abstract
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace CineVerse.DataAccessLayer.Abstract
 {
     public interface IGenericDal<T> where T : class
     {
-        void Insert(T entitiy);
-        void Update(T entitiy);
-        void Delete(T entitiy);
+        void Insert(T entity);
+        void Update(T entity);
+        void Delete(T entity);
         List<T> GetAll();
         T GetById(int id);
     }

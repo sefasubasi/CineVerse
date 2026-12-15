@@ -5,7 +5,9 @@ using System.Text;
 
 namespace CineVerse.DataAccessLayer.Abstract
 {
-    public interface IActorDal: IGenericDal<Actor>
+    public interface IActorDal : IGenericDal<Actor>
     {
+        void Delete(Actor entity);
+        List<Actor> GetAll();
     }
 }

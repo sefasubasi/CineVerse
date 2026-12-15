@@ -7,10 +7,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Abstract\" />
-    <Folder Include="Containers\" />
     <Folder Include="Helpers\" />
     <Folder Include="Messages\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CineVerse.DataAccessLayer\CineVerse.DataAccessLayer.csproj" />
   </ItemGroup>
 
 </Project>
