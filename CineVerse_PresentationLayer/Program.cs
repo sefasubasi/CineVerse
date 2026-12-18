@@ -1,6 +1,19 @@
+using CineVerse.BussinessLayer.Abstract;
+using CineVerse.BussinessLayer.Containers;
+using CineVerse.DataAccessLayer.Abstract;
+using CineVerse.DataAccessLayer.Context;
+using CineVerse.DataAccessLayer.EntityFramework;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+builder.Services.AddDbContext<CineverseContext>();
+builder.Services.AddScoped<IGenreService, GenreManager>();
+builder.Services.AddScoped<IGenreDal, EFGenreDal>();
+
+builder.Services.AddScoped<IMovieService, MovieManager>();
+builder.Services.AddScoped<IMovieDal, EFMovieDal>();
+
 builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
